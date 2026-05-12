@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur de mèmes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Générateur de mèmes</h1>
+    <p>Ajoute une image, écris des textes, puis sauvegarde ou partage ton mème.</p>
+</header>
+
+<main>
+    <section class="editeur">
+        <div class="formulaire">
+            <label for="image">Image</label>
+            <input type="file" id="image" accept="image/*">
+
+            <label for="texte-haut">Texte du haut</label>
+            <input type="text" id="texte-haut" placeholder="Texte du haut">
+
+            <label for="texte-bas">Texte du bas</label>
+            <input type="text" id="texte-bas" placeholder="Texte du bas">
+
+            <button type="button" id="bouton-telecharger" disabled>Télécharger l'image</button>
+            <button type="button" id="bouton-sauvegarder" disabled>Sauvegarder dans la galerie</button>
+            <button type="button" id="bouton-partager" disabled>Partager</button>
+        </div>
+
+        <div class="zone-canvas">
+            <canvas id="canvas-meme" width="600" height="400">
+                Votre navigateur ne supporte pas le canvas.
+            </canvas>
+        </div>
+    </section>
+
+    <section class="section-galerie">
+        <h2>Galerie locale</h2>
+        <div id="galerie" class="galerie"></div>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
